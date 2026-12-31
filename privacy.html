@@ -1,22 +1,52 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Taktova Privacy Policy</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head><body><main>
 <nav><a href="./">Taktova</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 7 December 2026</p>
+<p class="meta">Effective 31 December 2026</p>
 <p>This policy covers the Taktova app for macOS, including its TestFlight beta, and this website. Questions: <a href="mailto:support@taktova.com">support@taktova.com</a>.</p>
 <h2>The short version</h2>
-<p>Taktova has no account of its own, no analytics, no advertising and no tracking. Your API key and your App Store Connect data are not sent to the developer of Taktova.</p>
+<p>Taktova has no account of its own, no analytics, no advertising and no tracking. Your API key, your App Store Connect data, your plans and your notes are not sent to the developer of Taktova.</p>
 <h2>Your API key</h2>
-<p>Taktova works with an App Store Connect API key that you create and import. The key is stored in the macOS keychain on your Mac. Taktova uses it to sign its requests to Apple; the key itself is not sent.</p>
-<h2>Your App Store Connect data</h2>
-<p>Taktova reads the data your key gives access to, such as apps, versions, builds, prices, and the names and email addresses of testers and team members. It shows this data to you and keeps what it needs on your Mac: cached data, your drafts and settings, and a history of changes and requests. The request history is kept for up to 30 days.</p>
+<p>You can plan in Taktova without a key. To work with your App Store Connect account, Taktova uses an API key that you create and connect. It reads the key file once and stores the key in the macOS keychain on this Mac, where macOS lets only Taktova's own programs read it. The key is not synced to your other devices. Taktova uses it to sign its requests to Apple; the key itself is not sent. Taktova keeps no copy of the file; delete it if you no longer need it.</p>
+<p>If you set up the confirmation key, it is made in your Mac's Secure Enclave and used with Touch ID, or with another way macOS offers to confirm that it is you. Taktova never receives your fingerprint or your password.</p>
+<h2>What Taktova keeps on your Mac</h2>
+<p>Taktova reads the data your key gives access to, such as apps, versions, builds, prices, and the names and email addresses of testers, and shows it to you. It keeps on this Mac:</p>
+<ul>
+<li>your teams and apps, and what it last saw of them, so that it can tell you what changed;</li>
+<li>your edits that are not sent yet, which can include a review contact and a demo account's user name, but never its password;</li>
+<li>your settings, including a default review contact if you save one, and a record of the confirmation key if you set it up;</li>
+<li>your releases, tasks, checklists and notes;</li>
+<li>a history of their saved edits for about 90 days, including text you have since changed or removed. You can clear it earlier in Settings › History;</li>
+<li>a list of the requests sent to App Store Connect, for up to 30 days, without your key and without the contents of your changes. Email addresses in it are masked;</li>
+<li>a log of the changes you confirmed and of what Taktova noticed in your apps, limited by size and not by time. Email addresses in it are masked;</li>
+<li>the agents you allowed, with their access, in the keychain. After you revoke one, its name stays beside its edits and jobs in the history and the log;</li>
+<li>the plans agents prepared, for up to 7 days or until you answer them; one that failed is kept within those days so that you can retry it. A plan can hold what the agent put in it, such as the names and email addresses of testers to add, or contact details for review. A short record without those details stays for up to 7 more days.</li>
+</ul>
+<p>Backups you make of your Mac, for example with Time Machine, can include this data.</p>
 <h2>Network connections</h2>
-<p>Taktova connects to Apple's App Store Connect service and to the addresses Apple provides for uploading files and loading images. Changes you confirm and files you choose to upload are sent to Apple. Apple handles them under your agreements with Apple and <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+<p>Taktova connects to:</p>
+<ul>
+<li><b>App Store Connect</b>, and the addresses Apple gives for uploading files and loading images. Changes you confirm and files you choose to upload are sent to Apple. While it prepares a plan, Taktova asks Apple what it needs for it. This can include email addresses entered for an internal TestFlight group, to see whether they belong to your team, and new prices by number of seats, to have them calculated. That changes nothing in App Store Connect. Once a team is connected, Taktova also checks by itself for news of your apps while its background service is working; you can turn this off in Settings › Background.</li>
+<li><b>Apple's public App Store search</b>, when you look for an app there. This works before you connect any key. The words you type, or the app's ID from a link you paste, and the country shown beside the search go to Apple, only when you press Search or Return. The icons of the results are loaded from Apple too.</li>
+<li><b>Websites that your app's own support and privacy policy addresses name</b>, only when you press Check Links. Taktova then asks these addresses of the version you are looking at whether they answer, and follows a few redirects. These sites can be anyone's, not only Apple's. Beyond the address itself, the request says nothing about you, your app or Taktova, and it carries no cookies. As with any visit, the site sees your network address.</li>
+</ul>
+<p>Apple handles what it receives under your agreements with Apple and <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. Some buttons open a page of Apple's in your browser.</p>
+<h2>The background service</h2>
+<p>The part of Taktova that holds your key and talks to App Store Connect is a background service on your Mac. It is off until you allow it. Once allowed, it also starts when you log in, and ends by itself shortly after if nothing needs it. You can switch it off in Settings › Background. The <a href="support.html">Support page</a> says more.</p>
 <h2>AI agents</h2>
-<p>Agents have no access unless you give it. If you allow an AI agent to connect, it can read the data you permit and prepare changes for you to confirm. What it reads goes to the AI client you set up, and that client may send it to its own provider under that provider's privacy policy. You can revoke an agent's access in Taktova's settings at any time.</p>
+<p>No AI agent has access until you add it in Settings › Agents. There you choose its apps and what it may do. Its access ends after 1, 7, 30 or 90 days, as you choose, unless you renew it. You can revoke it at any time.</p>
+<ul>
+<li><b>It can read</b> the App Store Connect data of the apps you chose, such as versions, store texts, builds, TestFlight groups, prices and purchases; its own jobs and requests of the last 7 days and, if you allow that, all others of those apps, including yours; the builds and screenshots in folders you choose for it; and, if you allow planning, the releases, tasks and checklists of those apps with their history.</li>
+<li><b>It can change</b> your releases, tasks and checklists, including your checklist library, only if you allow that. These edits are saved at once, without asking you each time. They are listed under the agent's name, and you can take them back for as long as the history is kept.</li>
+<li><b>It can prepare</b> changes to App Store Connect if you allow that. No change is made there until you confirm it.</li>
+<li><b>It is not given</b> your API key, your notes in Taktova, your unsent edits, the names and email addresses of testers, your review contact, or your demo account's password. It sees how many testers a group has, and Apple's IDs of those who have not accepted yet.</li>
+</ul>
+<p>What an agent reads goes to the AI client you set up, and that client may send it to its own provider under that provider's privacy policy.</p>
 <h2>Files</h2>
-<p>Taktova reads only the files and folders you choose, such as builds and screenshots.</p>
+<p>Taktova reads only the files and folders you choose, such as key files, builds, screenshots and lists of testers.</p>
 <h2>Deleting your data</h2>
-<p>You can remove a team's API key in Taktova. Deleting the app may leave its data folder and keychain items on your Mac; write to us if you need help removing them. To stop a key from working, revoke it in App Store Connect.</p>
+<p>You can remove a team's API key on the team's page. If you remove a team, its plans, notes, unsent edits, history and log lines stay on this Mac, with its name and the IDs of its key but not the key itself, until you delete the team for good in Settings › General. Removing an app you planned without a key deletes its plan, notes and history. Deleting Taktova itself may leave its data folder and keychain items on your Mac; write to us if you need help removing them. To stop a key from working, revoke it in App Store Connect.</p>
+<h2>Crash reports</h2>
+<p>Taktova sends no crash reports itself. macOS asks you whether to share crash reports with app developers; if you agree, Apple passes them on to us. We use them only to fix problems.</p>
 <h2>TestFlight</h2>
 <p>If you test Taktova through TestFlight, Apple shares information with the developer, such as your name or email address if you were invited by email, crash reports, usage information and the feedback you send. It is used only to run the beta and improve the app. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
 <h2>Support email</h2>
