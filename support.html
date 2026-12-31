@@ -6,17 +6,18 @@
 <p>TestFlight testers can also send feedback with a screenshot from the TestFlight app.</p>
 <p><b>Never send us your API key</b> (the .p8 file). We do not need it to help you. Please hide private details in screenshots.</p>
 <h2>System requirements</h2>
-<ul><li>macOS 26 or later.</li><li>To work with your own apps: an App Store Connect API key for your team. The demo needs no key.</li></ul>
+<ul><li>macOS 26 or later.</li><li>To work with your App Store Connect account: an API key of your team. Planning and the demo need no key.</li></ul>
 <h2>Frequently asked questions</h2>
 <h2 style="font-size:17px">How do I connect my team?</h2>
-<p>Create an API key in App Store Connect under Users and Access › Integrations, then choose Add Team in Taktova and import the .p8 file. What you can see and change depends on the role you gave the key.</p>
+<p>In App Store Connect, open Users and Access › Integrations and make a team key with App Manager access. An Account Holder or an Admin can do this. Download the key file; Apple lets you do it once. In Taktova, choose File › Add Team…, drop the file on the screen, paste the Issuer ID shown above the list of keys, name the team and press Connect. If Taktova asks about its background service, choose Allow. Individual keys do not work. What you can see and change depends on the access you gave the key.</p>
 <h2 style="font-size:17px">Can I try Taktova without a key?</h2>
-<p>Yes. Choose Don't Allow when Taktova asks about its background service at first launch. It reopens in a demo with a made-up account, and nothing is sent to Apple.</p>
+<p>Yes, in two ways. You can plan your own app: find it in the App Store, or name one that is not there yet, and use releases, tasks, checklists and notes. They stay on your Mac. Or choose Taktova › Open the Demo in the menu bar to look around with made-up apps. The demo sends nothing to Apple. Leave the Demo, in the same menu, brings you back.</p>
 <h2 style="font-size:17px">Why does Taktova ask to allow a background service?</h2>
-<p>The service is the part of Taktova that talks to App Store Connect. It does not start at login. It starts when Taktova, or an AI agent you allowed, needs it, and stops by itself about five minutes after the last connection or job ends. You can switch it off in System Settings › General › Login Items.</p>
+<p>The service is the part of Taktova that holds your key and talks to App Store Connect. Taktova asks when you first need it: when you connect a team, press Connect in a section that needs your account, or set up an agent. If you choose Don't Allow, your plans, notes and checklists work as before, and you can allow the service later.</p>
+<p>Once allowed, the service starts when Taktova, or an AI agent you allowed, needs it, and stops by itself about five minutes after the last connection or job ends. It also starts when you log in to your Mac, and ends by itself shortly after if nothing needs it. You can switch it off in Taktova under Settings › Background, or in System Settings › General › Login Items.</p>
 <h2 style="font-size:17px">Can Taktova change my apps without asking?</h2>
-<p>No. Every change to App Store Connect is shown as a plan first and is sent only after you confirm it.</p>
+<p>No. Every change to App Store Connect is shown as a plan first and is sent only after you confirm it. This is also true of changes an AI agent prepares. An agent can edit your releases, tasks and checklists in Taktova without asking each time, but only if you allow it in Settings › Agents.</p>
 <h2 style="font-size:17px">How do I disconnect a team?</h2>
-<p>Remove the team's API key from this Mac in Taktova. To stop the key from working anywhere, revoke it in App Store Connect too.</p>
+<p>Open the team from the foot of the sidebar and press Remove… beside its API key. You can then remove the team too. Its plans, notes, unsent edits and history stay on this Mac until you delete the team for good in Settings › General. To stop the key from working anywhere, revoke it in App Store Connect.</p>
 <footer><a href="privacy.html">Privacy Policy</a></footer>
 </main></body></html>
